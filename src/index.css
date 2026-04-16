@@ -1,0 +1,47 @@
+:root {
+  font-family: 'Helvetica', sans-serif;
+  padding: 0px;
+
+}
+
+.body {
+    margin: 0px ;
+}
+
+.cabecalho {
+  background-color: #002249;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.titulo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.contato {
+  font-size: 16px;
+  color: #ffffff;
+}
+
+.areaprojetos {
+  padding: 20px;
+  background-color: rgb(248, 252, 255);
+}
+
+.projetos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.projeto {
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
